@@ -1,7 +1,7 @@
 import mongoose, { mongo, now } from 'mongoose';
 
 
-mongoose.connect('mongodb+srv://Grupo-18:grupo18@cursadanodejs.ls9ii.mongodb.net/Node-js')
+mongoose.connect('mongodb+srv://grupo-30:grupo-30@cluster0.blryo.mongodb.net/NodeMod3Cohorte5')
 
 .then(() => console.log('Conexión exitosa a MongoDB'))
 .catch(error => console.error('Error al conectar a MongoDB:', error));
@@ -17,7 +17,7 @@ const superheroSchema = new mongoose.Schema({
     enemigos: [String],
     createdAt: {type: Date, default: now},
     creador: String
-}, {collection: 'Grupo-18'});
+}, {collection: 'Grupo-30'});
 
 const SuperHero = mongoose.model('SuperHero', superheroSchema);
 
